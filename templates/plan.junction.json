@@ -8,10 +8,10 @@
     {
       "step_id": "S0",
       "from": { "eidolon": "human", "version": "n/a" },
-      "to":   { "eidolon": "atlas", "version": "<atlas semver, e.g. 1.13.0>" },
+      "to":   { "eidolon": "locke", "version": "<locke semver, e.g. 1.15.0>" },
       "performative": "REQUEST",
       "edge_origin": "roster",
-      "objective": "<One sentence: what ATLAS should scout before RAMZA plans, e.g. 'Scout the auth module for MFA extension points.'>",
+      "objective": "<One sentence: what Locke should scout before RAMZA plans, e.g. 'Scout the auth module for MFA extension points.'>",
       "artifact": {
         "kind": "prompt",
         "schema_version": "1.0",
@@ -22,11 +22,11 @@
     },
     {
       "step_id": "S1",
-      "from": { "eidolon": "atlas", "version": "<atlas semver>" },
+      "from": { "eidolon": "locke", "version": "<locke semver>" },
       "to":   { "eidolon": "ramza", "version": "0.1.0" },
       "performative": "INFORM",
       "edge_origin": "roster",
-      "objective": "<One sentence: refine ATLAS's scout report into a decision-ready RAMZA spec, e.g. 'Produce the RS->S->P->E->C->T->A spec for TOTP-based MFA.'>",
+      "objective": "<One sentence: refine Locke's scout report into a decision-ready RAMZA spec, e.g. 'Produce the RS->S->P->E->C->T->A spec for TOTP-based MFA.'>",
       "model_tier_hint": "reasoning-class",
       "constraints": { "trust_level": "standard" }
     },
