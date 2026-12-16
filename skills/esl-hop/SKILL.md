@@ -32,7 +32,7 @@ cortex `methodology/cortex/esl-protocol.md`.
    the change routes to Kupo at all. Trivial ESL-level work routes to
    **Kupo**, not you; you take **lite** or **full**.
 2. **propose** — call
-   `mcp__tonberry__propose --change_id <id> --maker vivi --checker <kupo|vigil> --has_code <bool>`.
+   `mcp__tonberry__propose --change_id <id> --maker vivi --checker <kupo|nashu> --has_code <bool>`.
    This scaffolds `.spectra/changes/<id>/change.json`.
 3. **specify** — run your normal **RS → S → P → E → C → T → (R) → A** cycle
    (every gate through `bin/ramza-*`, see `skills/methodology/SKILL.md`) and emit the
@@ -52,7 +52,7 @@ cortex `methodology/cortex/esl-protocol.md`.
 
 ## Invariants
 
-- **maker(vivi) ≠ checker(kupo/vigil)** — distinct roles, always, at the ESL
+- **maker(vivi) ≠ checker(kupo/nashu)** — distinct roles, always, at the ESL
   layer. Separately, your own plan critique is maker≠checker too
   (`ramza-gate critic`, mandatory at tier=full) — two independent
   enforcements, never conflated.

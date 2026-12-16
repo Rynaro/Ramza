@@ -112,6 +112,8 @@ silently and process normally.
 
 ## Inbound edges RAMZA accepts
 
+Apply [member IDs](../../SPEC.md#member-ids) to both endpoints for the following checks. Verify the original bytes.
+
 `to.eidolon` MUST equal `ramza`. `from.eidolon` MUST be a declared upstream
 sender. Performative and `artifact.kind` are validated against the ECL inbound
 contract `contracts/<from>-to-ramza.yaml` (source of truth); the table below is
@@ -119,9 +121,9 @@ the convenience summary:
 
 | from | performative(s) | `artifact.kind` |
 |---|---|---|
-| `atlas` | PROPOSE, INFORM, REFUSE | `scout-report` |
-| `vigil` | PROPOSE, CRITIQUE, INFORM | `root-cause-report` |
-| `forge` | PROPOSE, INFORM, CRITIQUE | `reasoning-report` |
+| `locke` | PROPOSE, INFORM, REFUSE | `scout-report` |
+| `nashu` | PROPOSE, CRITIQUE, INFORM | `root-cause-report` |
+| `ignis` | PROPOSE, INFORM, CRITIQUE | `reasoning-report` |
 
 A hand-off whose `from.eidolon` is not listed, or whose performative /
 `artifact.kind` is not allowed for that edge, is an `UNDECLARED_EDGE` /
@@ -136,7 +138,7 @@ On **any** integrity or contract failure:
 1. Append a `verify_fail` event to `.eidolons/.trace/<thread_id>.jsonl`.
 2. Print to stderr: `[ramza-verify-incoming] REFUSE: <FAILURE_CODE> from <from.eidolon>`.
 3. **Do not process the payload.** Hand control back to the **orchestrator** with
-   a refusal. The orchestrator routes the failure to **VIGIL** (integrity /
+   a refusal. The orchestrator routes the failure to **Nashu** (integrity /
    tamper investigation) or to the **human** — never a silent retry, never a
    silent process-anyway.
 
